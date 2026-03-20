@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skin Stories Counter</title>
+  <link rel="icon" href="Deigne/Logo/Ein%20neues%20Kapitel%20bei%20Skinstories%20beginnt-%20frischer%20Spirit,%20klare%20Vision%20und%20ein%20Team,%20das%20kaum%20.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <img class="corner-logo" src="Deigne/Logo/Ein%20neues%20Kapitel%20bei%20Skinstories%20beginnt-%20frischer%20Spirit,%20klare%20Vision%20und%20ein%20Team,%20das%20kaum%20.jpg" alt="Skin Stories" />
+  <main class="app">
+    <header class="header">
+      <h1 class="title">Counter</h1>
+      <p class="subtitle">Tippe auf die Buttons, um Besucher zu zählen. Die Zahlen bleiben gespeichert.</p>
+    </header>
+
+    <section class="cards" id="capture-area" aria-label="Besucher Zähler">
+      <div class="card" aria-label="Besucher rein">
+        <div class="card__label">Besucher rein</div>
+        <div class="card__value" id="count-in" role="status" aria-live="polite">0</div>
+        <div class="controls" aria-label="Besucher rein Steuerung">
+          <button class="btn btn--primary" id="btn-in-plus1" type="button">+1</button>
+          <button class="btn btn--primary" id="btn-in-minus1" type="button">-1</button>
+          <button class="btn btn--primary" id="btn-in-plus5" type="button">+5</button>
+          <button class="btn btn--primary" id="btn-in-minus5" type="button">-5</button>
+        </div>
+      </div>
+
+      <div class="card" aria-label="Besucher raus">
+        <div class="card__label">Besucher raus</div>
+        <div class="card__value" id="count-out" role="status" aria-live="polite">0</div>
+        <div class="controls" aria-label="Besucher raus Steuerung">
+          <button class="btn btn--secondary" id="btn-out-plus1" type="button">+1</button>
+          <button class="btn btn--secondary" id="btn-out-minus1" type="button">-1</button>
+          <button class="btn btn--secondary" id="btn-out-plus5" type="button">+5</button>
+          <button class="btn btn--secondary" id="btn-out-minus5" type="button">-5</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="actions" aria-label="Aktionen">
+      <button class="btn btn--ghost" id="btn-sound-toggle" type="button">Sound: An</button>
+      <button class="btn btn--ghost" id="btn-download" type="button">Als Bild herunterladen (PNG)</button>
+    </section>
+
+    <footer class="footer">
+      <div class="hint">
+        Sound: bei jedem <strong>50.</strong> Besucher rein (Sound-Datei kommt von dir).
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" integrity="sha256-c3Rzs4JbE7x8M3F5fYy8ZcOQ9yG+K2S+5hHj6z9gqG0=" crossorigin="anonymous"></script>
+  <script id="sound-manifest" type="application/json">{"files":["40061441-crowd-cheering-sound-effect-258730.mp3","alex_jauk-oh-my-god-185142.mp3","alex_jauk-sarcastic-clapping-sound-186117.mp3","dragon-studio-wow-423653.mp3","driken5482-applause-cheer-236786.mp3","freesound_community-bruh-sound-effect-1-6970.mp3","iyousef12-uwu-sound-119010.mp3","kittenstrike1-quothello-therequot-158832.mp3","nyan-cat_1.mp3","shelvis_makes_games-sus-meme-sound-181271.mp3","shut_up_ghost-cartoon-yay-140921.mp3","storegraphic-crowd-cheers-477401.mp3","vvqne-applause-383901.mp3"]}</script>
+  <script src="script.js"></script>
+</body>
+</html>
